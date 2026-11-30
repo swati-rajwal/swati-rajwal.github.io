@@ -1,7 +1,7 @@
 ---
 layout: archive
 permalink: /
-title: "It's me, hi👋"
+title: "Swati Rajwal"
 author_profile: true
 redirect_from: 
   - /about/
