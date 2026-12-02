@@ -8,7 +8,6 @@ author_profile: true
 
 <h3>Useful/helpful advice from Professors or students</h3>
 
-1. CHIP Summer Internship Guide: https://www.chip.org/internship/chip-summer-internship-guide 
 2. Advice on: [<a href="https://co2.ini.uzh.ch/Openings/warning.html" target="_blank">pursuing a PhD by Matthew Cook</a>], <a href="https://jxyzabc.blogspot.com/2012/10/faq-applying-to-graduate-school-for.html" target="_blank">CS PhD admissions by Jean Yang</a>
 3. Tips on admission: <a href="https://maria-antoniak.github.io/2020/11/27/phd-applications.html" target="_blank">Maria Antoniak</a> has written useful guides
 4. Amazing panel video by <a href="https://www.youtube.com/watch?v=z6TkkdlRWcU" target="_blank">Himabindu Lakkaraju</a>
@@ -20,7 +19,8 @@ author_profile: true
 
 <h3>Magazine articles</h3>
 
-1. Second Chances: What I Learned in Reapplying for a PhD <a href="https://magazine.awis.org/summer-2026/page-22" target="_blank">Association for Women in Science (AWIS)</a> or <a href="https://awis.org/resource/second-chances-what-i-learned-in-reapplying-for-a-phd/" target="_blank">Website version</a>
+1. CHIP Summer Internship Guide: https://www.chip.org/internship/chip-summer-internship-guide 
+2. Second Chances: What I Learned in Reapplying for a PhD <a href="https://magazine.awis.org/summer-2026/page-22" target="_blank">Association for Women in Science (AWIS)</a> or <a href="https://awis.org/resource/second-chances-what-i-learned-in-reapplying-for-a-phd/" target="_blank">Website version</a>
 2. What the AAAS CASE Workshop Taught Me About Science and Policy: <a href="https://awis.org/resource/what-the-aaas-case-workshop-taught-me-about-science-and-policy/" target="_blank">Association for Women in Science (AWIS)</a>
 3. Bridging Brains and Bytes: A Computer Scientist's Role in Neuroscience: <a href="https://www.womeninneuroscienceuk.org/post/bridging-brains-and-bytes-a-computer-scientist-s-role-in-neuroscience" target="_blank">Women in Neuroscience, UK</a>
 4. The do's & don'ts of writing a research request email: <a href="https://dl.acm.org/doi/abs/10.1145/3538535" target="_blank">Article in XRDS ACM</a>
