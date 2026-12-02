@@ -8,7 +8,8 @@ author_profile: true
 
 <h3>Useful/helpful advice from Professors or students</h3>
 
-1. Advice on: [<a href="https://co2.ini.uzh.ch/Openings/warning.html" target="_blank">pursuing a PhD by Matthew Cook</a>], <a href="https://jxyzabc.blogspot.com/2012/10/faq-applying-to-graduate-school-for.html" target="_blank">CS PhD admissions by Jean Yang</a>
+1. CHIP Summer Internship Guide: https://www.chip.org/internship/chip-summer-internship-guide
+2. Advice on: [<a href="https://co2.ini.uzh.ch/Openings/warning.html" target="_blank">pursuing a PhD by Matthew Cook</a>], <a href="https://jxyzabc.blogspot.com/2012/10/faq-applying-to-graduate-school-for.html" target="_blank">CS PhD admissions by Jean Yang</a>
 3. Tips on admission: <a href="https://maria-antoniak.github.io/2020/11/27/phd-applications.html" target="_blank">Maria Antoniak</a> has written useful guides
 4. Amazing panel video by <a href="https://www.youtube.com/watch?v=z6TkkdlRWcU" target="_blank">Himabindu Lakkaraju</a>
 5. On successful research by <a href="https://avt.im/blog/on-successful-research/" target="_blank">Alexander Terenin</a>
